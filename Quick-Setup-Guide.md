@@ -25,7 +25,7 @@ Go to Virtualbox's download page, [https://www.virtualbox.org/wiki/Downloads](ht
 
 Note: the author used Virtual 4.3.6 when writing this wiki page. If you find any trouble in the later steps, try installing the old 4.3.6.
 
-We need one Linux host, plus two virtual machines, one as the router, and the other as the server. Download the prepared virtualbox images, "Voyage Router 0.9.2.tar.xz" and "Voyage Server 0.9.2.tar.xz" from the release page.
+We need one Linux host, plus two virtual machines, one as the router, and the other as the server. Download the prepared virtualbox images, "**Voyage Router 0.9.2.tar.xz**" and "**Voyage Server 0.9.2.tar.xz**" from the release page.
 
 Create a folder named **"VirtualBox VMs"** in the home folder, and extract the xz files to the created folder. Then double click on the .vbox files and add the prepared virtual machine to VirtualBox.
 
